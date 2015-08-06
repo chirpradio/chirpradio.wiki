@@ -33,3 +33,5 @@ Feihong, Shawn, Billy, John, Patrick
 [Logic for generating NML file](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/nml_writer.py)
 
 [Entry point for updating DJDB](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/do_push_artists_to_chirpradio.py) - It looks like only artist metadata is updated?
+
+[It appears that DJDB knows nothing about the locations of tracks](https://github.com/chirpradio/chirpradio/blob/master/djdb/models.py#L525)
