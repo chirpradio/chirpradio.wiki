@@ -23,3 +23,13 @@ Feihong, Shawn, Billy, John, Patrick
 - Would it make more sense to do artist disambiguation using the data in DJDB?
 - Where do the music files get moved to?
 - Besides the previous list of items above, what else does the import process do?
+
+## Feihong's notes
+
+[Entry point for import process](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/do_periodic_import.py)
+
+[Entry point for generating NML file](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/do_generate_collection_nml.py)
+
+[Logic for generating NML file](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/nml_writer.py)
+
+[Entry point for updating DJDB](https://github.com/chirpradio/chirpradio-machine/blob/master/chirp/library/do_push_artists_to_chirpradio.py) - It looks like only artist metadata is updated?
