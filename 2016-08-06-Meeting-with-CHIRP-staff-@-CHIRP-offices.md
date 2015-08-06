@@ -1,20 +1,22 @@
-In attendance: Feihong, Shawn, Billy, John, Patrick
+## In attendance
 
-Miscellaneous points:
+Feihong, Shawn, Billy, John, Patrick
+
+## Miscellaneous points
 
 - Unable to get Ember app to run the import process. Last time it was run was in May?
 - Traktor can handle AAC files. There's no hard requirement that all files be MP3.
 - Traktor does autogain.
 - Artist whitelist is not strictly necessary, especially if it becomes possible to edit more metadata in DJDB.
 
-Import process does:
+## Things done by the import process
 
 - Warns about alternate spellings for artist names.
 - Checks that all tracks in an album are present.
 - Export metadata (title, artist, album, track number, track count) to DJDB.
 - Export NML file for use by Traktor.
 
-Questions:
+## Questions
 
 - Does DJDB know about the file system locations of tracks?
 - Would it make more sense to do the export of the NML file using the data in DJDB?
