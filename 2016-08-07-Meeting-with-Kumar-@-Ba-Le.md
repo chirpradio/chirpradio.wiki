@@ -19,4 +19,8 @@ We didn't have time to go into any detail, but Kumar feels that there is enough 
 
 ## Kumar's recommendations
 
+We should change the code that deals with the artist white list to use the local database rather than Github.
 
+We should try to enhance the existing [web-based app](https://github.com/chirpradio/chirpradio-manager) rather than write a new one from scratch.
+
+The command-line program should be refactored so that it can do one album at a time (instead of all albums all at once), so that it can give more immediate feedback.
