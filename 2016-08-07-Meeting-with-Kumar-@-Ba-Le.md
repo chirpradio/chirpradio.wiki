@@ -9,7 +9,7 @@ I focused on these two questions:
 - Would it make more sense to do the export of the NML file using the data in DJDB?
 - Would it make more sense to do artist disambiguation using the data in DJDB?
 
-Unfortunately, the answer to both of these questions is no. The GAE datastore used for DJDB is not a traditional database, so it has some unusual weaknesses. In particular, queries that ask for a lot of rows at once will time out before completion. That means it is not practical to get the full set of rows for any table on demand. This means that the master database has to be the one sitting on the filesystem of the Linux server.
+Unfortunately, the answer to both of these questions is no. The GAE datastore used for DJDB is not a traditional database, so it has some unusual weaknesses. In particular, queries that ask for a lot of rows at once will time out before completion. That means it is not practical to get the full set of rows for any table on demand. For now, the master database has to be the one sitting on the filesystem of the Linux server.
 
 I also asked him this question:
 
@@ -23,7 +23,7 @@ We should change the code that deals with the artist white list to use the local
 
 We should try to enhance the existing [web-based app](https://github.com/chirpradio/chirpradio-manager) rather than write a new one from scratch.
 
-The command-line program should be refactored so that it can do one album at a time (instead of all albums all at once), so that it can give more immediate feedback.
+The command-line program should be refactored so that it can do one album at a time (instead of all albums at once), so that it can give more immediate feedback.
 
 ## Feihong's notes
 
