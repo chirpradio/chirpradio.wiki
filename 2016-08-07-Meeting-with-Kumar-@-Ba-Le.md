@@ -29,4 +29,4 @@ The command-line program should be refactored so that it can do one album at a t
 
 I'll spend a bit more time trying to see why I can't successfully run chirpradio-manager on my own machine.
 
-I looked it up and Google does offer hosted MySql databases. So the GAE datastore is not the only storage option. However, migrating from the datastore to a relational database is a pretty big change, and doesn't seem like a realistic goal in the short-term.
+I looked it up and Google does offer hosted MySql databases. MySql is a relational database that would allow us to use DJDB as the canonical database. However, migrating from the datastore to a relational database is a pretty big change, and doesn't seem like a realistic goal in the short-term.
